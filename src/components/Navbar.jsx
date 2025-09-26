@@ -21,7 +21,9 @@ const Navbar = () => {
         <img src={logo} alt="Logo" />
         <ul className='hidden md:flex gap-7 text-white'>
           {menu.map((item, index) => (
-            <li key={index} className='cursor-pointer hover:text-orange-400' href={item.link} >{item.name}</li>
+            <li key={index} className='cursor-pointer hover:text-orange-400'>
+              <a href={item.link}>{item.name}</a>
+            </li>
           ))}
         </ul>
         <button className='hidden md:block bg-white px-8 py-2 rounded-full'>Sign Up</button>
@@ -31,7 +33,9 @@ const Navbar = () => {
           <div className='absolute top-16 right-6 bg-white rounded shadow-lg p-4 w-40 flex flex-col gap-4 md:hidden'>
             <ul className='flex flex-col gap-4 text-gray-800'>
               {menu.map((item, index) => (
-                <li key={index} className='cursor-pointer hover:text-orange-400' href={item.link} >{item.name}</li>
+                <li key={index} className='cursor-pointer hover:text-orange-400'>
+                  <a href={item.link}>{item.name}</a>
+                </li>
               ))}
             </ul>
             <button className='bg-blue-400 text-white px-8 py-2 rounded-full mt-2' onClick={toggleMenu}>Sign Up</button>
