@@ -1,5 +1,6 @@
 import About from './components/About.jsx'
 import Header from './components/Header.jsx'
+import Project from './components/Project.jsx'
 
 function App() {
 
@@ -7,6 +8,7 @@ function App() {
     <div>
       <Header />
       <About />
+      <Project />
     </div>
   )
 }

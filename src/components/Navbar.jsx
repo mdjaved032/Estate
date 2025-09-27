@@ -34,7 +34,7 @@ const Navbar = () => {
             <ul className='flex flex-col gap-4 text-gray-800'>
               {menu.map((item, index) => (
                 <li key={index} className='cursor-pointer hover:text-orange-400'>
-                  <a href={item.link}>{item.name}</a>
+                  <a onClick={toggleMenu} href={item.link}>{item.name}</a>
                 </li>
               ))}
             </ul>
